@@ -3,11 +3,9 @@ I'll try to put here all the npm that i use ...
 like a documentation to remake a new project
 
 # INSTALL
-`
-* npm install -g create-react-app
+`* npm install -g create-react-app
 * create-react-app my-app
 * cd my-app
 * npm install --save-dev extend-tape
 * npm install --save-dev tape-jsx-equals
-* npm start / $ npm test
-`
+* npm start / $ npm test`
