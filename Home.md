@@ -3,7 +3,7 @@ I'll try to put here all the npm that i use ...
 like a documentation to remake a new project
 
 # INSTALL
-$ npm install -g create-react-app
+$ npm install -g create-react-app\n
 
 $ create-react-app my-app
 
