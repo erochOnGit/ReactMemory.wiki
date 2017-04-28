@@ -9,3 +9,4 @@ like a documentation to remake a new project
 * npm install --save-dev extend-tape
 * npm install --save-dev tape-jsx-equals
 * npm start / $ npm test
+* npm install tape --save-dev
